@@ -1,0 +1,35 @@
+/* Estilos para la Barra de Navegación (Navbar) */
+.navbar {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  z-index: 1000;
+  background: rgba(44, 62, 80, 0.9) !important; /* Fondo oscuro consistente */
+  backdrop-filter: blur(10px); /* Efecto vidrio */
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease;
+}
+
+.navbar-brand,
+.navbar-nav .nav-link {
+  color: #ecf0f1 !important;
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.2);
+}
+
+.navbar-text {
+  color: #ecf0f1 !important;
+}
+
+/* Estilos mejorados para los botones del navbar */
+.btn-outline-light {
+  border-width: 1.5px;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+.btn-outline-light:hover {
+  background-color: #fff;
+  color: #2c3e50;
+  transform: translateY(-2px); /* Pequeña elevación al pasar el mouse */
+  box-shadow: 0 4px 8px rgba(255, 255, 255, 0.2);
+}

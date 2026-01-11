@@ -1,0 +1,21 @@
+.cart-container {
+  min-height: 80vh;
+  padding-bottom: 50px;
+  /* Ajuste para que el navbar no tape el título */
+  padding-top: 6rem;
+}
+
+.cart-item-img {
+  width: 60px;
+  height: 60px;
+  object-fit: cover;
+  border: 1px solid #ddd;
+}
+
+.list-group-item {
+  transition: background-color 0.2s;
+}
+
+.list-group-item:hover {
+  background-color: #f9f9f9;
+}

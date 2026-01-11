@@ -1,70 +1,54 @@
-# Getting Started with Create React App
+# Mi Tienda - Aplicación Web de E-commerce
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+**Mi Tienda** es una aplicación web de comercio electrónico desarrollada con **React**. El proyecto ofrece una interfaz interactiva y responsiva para la visualización de productos destacados y cuenta con un panel de administración integrado conectado a **Firebase Firestore**.
 
-## Available Scripts
+**🔗 Demo en vivo:** [https://react-login-e129b.web.app](https://react-login-e129b.web.app)
 
-In the project directory, you can run:
+## 📋 Descripción General
+
+El aplicativo permite a los usuarios navegar por un catálogo de productos tecnológicos gestionados en tiempo real. Incluye funcionalidades de autenticación y una sección administrativa protegida por roles para realizar operaciones CRUD (Crear, Leer, Actualizar, Eliminar).
+
+### Características Principales
+
+- **Hero Section:** Bienvenida visual con llamada a la acción.
+- **Catálogo Dinámico:** Renderizado de productos obtenidos en tiempo real desde Firestore.
+- **Gestión de Usuarios:** Login y Logout integrados (Firebase Authentication).
+- **Panel de Administración (CRUD):** Interfaz para agregar, editar y eliminar productos, accesible solo para administradores.
+- **Persistencia de Datos:** Los cambios en el inventario se guardan en la nube.
+- **Diseño Responsivo:** Adaptado a dispositivos móviles mediante Bootstrap y CSS.
+
+## 🛠️ Tecnologías Utilizadas
+
+- **Frontend Framework:** React.js
+- **Base de Datos:** Firebase Firestore (NoSQL).
+- **Autenticación:** Firebase Authentication.
+- **Estilos:** CSS personalizado (`Home.css`) y Bootstrap.
+- **Iconos:** FontAwesome.
+- **Gestión de Paquetes:** NPM.
+
+## 🚀 Instalación y Ejecución
+
+En el directorio del proyecto, puedes ejecutar:
+
+### `npm install`
+
+Instala las dependencias necesarias para el proyecto.
 
 ### `npm start`
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+Ejecuta la aplicación en modo de desarrollo.\
+Abre http://localhost:3000 para verla en tu navegador.
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+## ⚙️ Configuración
 
-### `npm test`
+### 1. Firebase
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+Asegúrate de configurar tu archivo `src/firebaseConfig.js` con las credenciales de tu proyecto de Firebase.
 
-### `npm run build`
+### 2. Administración
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+La lógica de administración se encuentra en `src/home/Home.js`. Se valida el correo electrónico del usuario contra una constante para mostrar el panel de administración:
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
-
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
-
-### `npm run eject`
-
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
-
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
-
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
-
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
-
-## Learn More
-
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
-
-To learn React, check out the [React documentation](https://reactjs.org/).
-
-### Code Splitting
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
-
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+```javascript
+const adminEmail = "stalinrobles@gmail.com";
+```
